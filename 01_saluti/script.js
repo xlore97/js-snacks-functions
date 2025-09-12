@@ -2,12 +2,12 @@
 
 const userName = 'Mario';
 
-
 // Dichiara la funzione qui.
 
+const saluti = (saluti) => `Ciao ${saluti}`;
 
 // Invoca la funzione qui e stampa il risultato in console
 
-
+console.log(saluti(userName));
 
 //Risultato atteso se si passa 'Mario': // ciao Mario

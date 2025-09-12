@@ -2,12 +2,12 @@
 
 const names = ["Anna", "Luca", "Marco", "Adele", "Giovanni", "Alessandra"];
 
-
 // Dichiara la funzione qui.
 
+const getIniziali = (arr) => arr.map(nome => nome[0]);
 
 // Invoca la funzione qui e stampa il risultato in console
 
-
+console.log(getIniziali(names));
 
 //Risultato atteso: ["A", "L", "M", "A", "G", "A"]

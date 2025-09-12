@@ -2,12 +2,12 @@
 
 const names = ["Anna", "Luca", "Marco", "Adele", "Laura", "Alessandra"];
 
-
 // Dichiara la funzione qui.
 
+const filtroLettere = (arr, letter) => arr.filter(nome => nome[0] === letter);
 
 // Invoca la funzione qui e stampa il risultato in console
 
-
+console.log(filtroLettere(names, "A"));
 
 //Risultato atteso se si passa la lettera A: ["Anna", "Adele", "Alessandra"]
